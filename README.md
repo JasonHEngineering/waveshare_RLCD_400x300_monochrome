@@ -12,6 +12,7 @@ This is a programming package for a Waveshare ESP32-S3-RLCD-4.2. This is a monoc
 
 The cons is mainly on the need to connect to WiFi for most of the functions here.
 
+<<<<<<< HEAD
 ## Versions
 
 * **Waveshare_ESP32_RLCD_integration_Git_V1** - passwords and API keys in the firmware.
@@ -26,6 +27,8 @@ The cons is mainly on the need to connect to WiFi for most of the functions here
   V2's answer model (gpt-4.1-nano) was retired by OpenAI on 23 Oct 2026, so V2's Ask AI no longer answers:
   use V3. See the V3 readme for the before/after model list.
 
+=======
+>>>>>>> 89251cf8ee4571af6ba35e85c3694253d6ce1264
 More Details:
 
 WordPress - 
